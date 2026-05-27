@@ -1,0 +1,2 @@
+from aetheria_tools import predict_material_properties_tool
+print(predict_material_properties_tool(compound_formula="GaTe"))

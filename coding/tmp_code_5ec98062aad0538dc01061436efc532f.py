@@ -1,0 +1,1 @@
+print(predict_material_properties(compound_formula="SnSe"))

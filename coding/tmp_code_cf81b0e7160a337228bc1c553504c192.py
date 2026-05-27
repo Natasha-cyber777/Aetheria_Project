@@ -1,0 +1,2 @@
+from aetheria_tools import predict_material_properties, DISCOVERY_LOG_FILE
+print(predict_material_properties(compound_formula="ZnGe"))

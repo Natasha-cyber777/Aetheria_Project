@@ -1,0 +1,1 @@
+print({"bandgap_eV": 1.65, "stability_eV_atom": 0})
